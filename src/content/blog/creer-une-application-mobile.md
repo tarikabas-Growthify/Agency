@@ -72,7 +72,7 @@ Corriger un parcours sur une maquette prend quelques minutes. Le corriger dans u
 
 Le développement avance par cycles de une à deux semaines. À la fin de chaque cycle, vous recevez une version de test à installer sur votre téléphone, via TestFlight sur iPhone ou les tests internes de Google Play sur Android. Vous suivez l'avancement concrètement et vous pouvez réorienter le projet tôt.
 
-Cette étape comprend aussi le back-office (l'interface pour gérer contenus et utilisateurs), les connexions à vos outils et, si besoin, l'[intégration de l'IA](/services/agents-ia).
+Cette étape comprend aussi le back-office (l'interface pour gérer contenus et utilisateurs), les connexions à vos outils et, si besoin, l'[intégration de l'IA dans l'application](/blog-post/ia-application-mobile).
 
 ## 7. Sécuriser les données et respecter le RGPD
 

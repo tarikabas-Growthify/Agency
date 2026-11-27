@@ -67,7 +67,7 @@ C'est le poste le plus souvent oublié dans les devis. Une application n'est jam
 - **Les commissions des stores** sur les achats dans l'application. Chez Apple, le [Small Business Program](https://developer.apple.com/app-store/small-business-program/) réduit la commission à 15 % tant que vos revenus restent sous 1 million de dollars par an. Chez Google, dans l'Espace économique européen, le [barème a changé en 2026](https://support.google.com/googleplay/android-developer/answer/16954621?hl=en) : 10 % sur le premier million de dollars de revenus annuels et sur les abonnements, auxquels peuvent s'ajouter des frais de facturation.
 - **L'hébergement** du serveur et de la base de données, qui grandit avec le nombre d'utilisateurs.
 - **La maintenance** : chaque nouvelle version d'iOS et d'Android peut demander des ajustements. Companeo l'estime à 15 à 20 % du budget initial par an.
-- **L'usage de l'IA** : si votre application appelle un modèle d'IA, chaque requête a un coût. Il reste généralement modeste par utilisateur, mais il doit être estimé dès la conception.
+- **L'usage de l'IA** : si votre application appelle un modèle d'IA, chaque requête a un coût. Il reste généralement modeste par utilisateur, mais il doit être estimé dès la conception. Voir notre guide pour [intégrer l'IA dans une application mobile](/blog-post/ia-application-mobile).
 
 ## Freelance, agence ou no-code ?
 
@@ -77,7 +77,7 @@ C'est le poste le plus souvent oublié dans les devis. Une application n'est jam
 
 ## Comment réduire le budget sans sacrifier la qualité
 
-1. **Commencer par un MVP.** Une première version limitée à 3 à 5 fonctionnalités essentielles, pour tester votre marché avant d'investir davantage.
+1. **Commencer par un MVP.** Une première version limitée à 3 à 5 fonctionnalités essentielles, pour tester votre marché avant d'investir davantage. Nous détaillons cette démarche dans notre guide pour [créer une application mobile en 9 étapes](/blog-post/creer-une-application-mobile).
 2. **Valider un prototype cliquable** avant d'écrire la moindre ligne de code : changer un écran sur une maquette coûte quelques minutes, le changer une fois développé coûte des jours.
 3. **Choisir une base de code unique** pour iOS et Android quand votre projet le permet.
 4. **Utiliser des briques éprouvées** pour le paiement, l'authentification ou les notifications, plutôt que de tout redévelopper.
