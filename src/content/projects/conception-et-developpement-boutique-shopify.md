@@ -10,7 +10,7 @@ stack: ["Figma", "Shopify OS 2.0", "GA4", "Klaviyo"]
 tasks: "UX/UI sur Figma, intégration, paramétrage, performance, SEO"
 screenshot: ../../assets/images/projects/atelier-hanami.jpg
 screenshotAlt: "Page d'accueil de la boutique Shopify Atelier Hanami"
-order: 1
+order: 2
 ---
 
 L'entreprise souhaitait lancer une boutique en ligne de prêt-à-porter, « Atelier Hanami », avec un design fidèle aux maquettes Figma réalisées en amont.

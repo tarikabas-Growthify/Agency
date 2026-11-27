@@ -79,7 +79,7 @@ Ces positions changent chaque semaine : c'est tout l'intérêt de suivre le [rad
 
 ## Ce que ce projet dit de notre façon de travailler
 
-AI Trends Radar est un projet conçu par Growthify. Il repose sur les mêmes briques que celles que nous mettons en place chez nos clients :
+AI Trends Radar est un [projet conçu par Growthify](/projects/ai-trends-radar-tendances-ia). Il repose sur les mêmes briques que celles que nous mettons en place chez nos clients :
 
 - **La collecte automatique de données** depuis plusieurs sources publiques, chaque semaine, sans intervention manuelle.
 - **Un calcul transparent**, avec des règles claires sur ce qui est mesuré et ce qui ne l'est pas.

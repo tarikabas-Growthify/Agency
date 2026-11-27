@@ -10,7 +10,7 @@ stack: ["Figma", "Webflow CMS", "GTM", "HubSpot"]
 tasks: "UX/UI sur Figma, intégration Webflow, paramétrage, performance, SEO"
 screenshot: ../../assets/images/projects/influfinder.png
 screenshotAlt: "Page d'accueil du site InfluFinder"
-order: 2
+order: 3
 ---
 
 L'agence d'influenceurs InfluFinder souhaitait un site vitrine très moderne et épuré pour présenter ses services d'influence digitale et ses études de cas, et pour générer des prospects grâce à des landing pages ciblées.

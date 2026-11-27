@@ -8,7 +8,7 @@ stack: ["Figma", "WordPress", "Elementor", "Schema.org"]
 tasks: "UX/UI sur Figma, intégration WordPress, optimisation, performance, SEO"
 screenshot: ../../assets/images/projects/restaurant.png
 screenshotAlt: "Page d'accueil du site du restaurant Dar el Massaa"
-order: 3
+order: 4
 ---
 
 Le restaurant Dar el Massaa souhaitait un site vitrine fidèle à son univers culinaire, qui permette à ses clients de réserver facilement en ligne.
