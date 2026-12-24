@@ -39,6 +39,8 @@ Le **référencement SEO** attire chaque mois des visiteurs qui cherchent exacte
 
 Nous ne visons pas le trafic pour le trafic : nous visons les recherches qui génèrent du chiffre d'affaires, puis nous travaillons la conversion avec notre expertise [création de site web](/services/creation-site-web).
 
+Votre boutique est sur Shopify ? Notre guide du [SEO Shopify](/blog-post/seo-shopify) explique par où commencer, et notre [agence Shopify](/services/agence-shopify) peut s'en charger.
+
 ## Le SEO à l'heure de l'IA
 
 Vos clients ne cherchent plus seulement sur Google : ils interrogent aussi ChatGPT et Perplexity. Nous structurons vos contenus pour qu'ils soient compris et cités par ces nouveaux moteurs de réponse.

@@ -34,3 +34,5 @@ La boutique est 100 % responsive et dispose des modules essentiels de Shopify po
 - **Marketing et analytics** : intégration de GA4, Meta Pixel, Google Ads, e-mail marketing (Klaviyo, Mailchimp) et scénarios (abandon de panier, post-achat).
 - **Contenus** : retours et échanges, CGV, politique de confidentialité.
 - **Conformité** : bandeau cookies RGPD, mentions légales.
+
+Vous avez un projet de boutique ? Découvrez notre offre d'[agence Shopify à Paris](/services/agence-shopify), ou commencez par estimer le [prix d'une boutique Shopify](/blog-post/prix-boutique-shopify).

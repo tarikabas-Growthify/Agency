@@ -57,6 +57,8 @@ const services = defineCollection({
     h1: z.string(),
     // service mis en avant (badge « Service phare »)
     featured: z.boolean().default(false),
+    // page rattachée à un autre service (id) : elle existe, mais n'est pas listée dans les menus
+    parent: z.string().optional(),
     order: z.number(),
     icon: z.string(),
     short: z.string(),

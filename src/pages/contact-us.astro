@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { getMainServices } from '../utils/services';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Icon from '../components/Icon.astro';
@@ -7,7 +7,7 @@ import Turnstile from '../components/Turnstile.astro';
 import FAQ from '../components/FAQ.astro';
 import { site } from '../data/site';
 
-const services = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);
+const services = await getMainServices();
 const contactLd = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',

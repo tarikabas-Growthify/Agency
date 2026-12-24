@@ -88,4 +88,4 @@ Le succès en e-commerce ne doit rien au hasard. Il repose sur la technique et s
 
 Inutile de tout refaire d'un coup : choisissez la tendance qui répond à votre principal point de friction, testez, mesurez, puis passez à la suivante.
 
-Vous voulez appliquer ces tendances e-commerce à votre boutique ? Chez Growthify, [agence growth marketing à Paris](/services/growth-marketing), nous construisons des stratégies d'acquisition e-commerce boostées par l'IA, et nous assurons aussi la [création de boutiques en ligne](/services/creation-site-web). [Demandez votre audit e-commerce offert](/contact-us).
+Vous voulez appliquer ces tendances e-commerce à votre boutique ? Chez Growthify, [agence growth marketing à Paris](/services/growth-marketing), nous construisons des stratégies d'acquisition e-commerce boostées par l'IA, et nous assurons aussi la [création de boutiques Shopify](/services/agence-shopify). [Demandez votre audit e-commerce offert](/contact-us).

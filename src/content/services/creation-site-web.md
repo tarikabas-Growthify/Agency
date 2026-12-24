@@ -46,4 +46,6 @@ Le résultat : un site rapide, beau et conçu pour transformer vos visiteurs en 
 
 Nous ne livrons pas un site pour disparaître ensuite. Chaque page est pensée pour un objectif (prise de contact, achat, inscription), puis mesurée et améliorée.
 
+Vous vendez en ligne ? Notre [agence Shopify à Paris](/services/agence-shopify) s'occupe de la création, de la migration et du référencement de votre boutique.
+
 Votre site devient la base de votre croissance : prêt pour le [référencement SEO](/services/strategie-seo), pour vos campagnes et pour accueillir des [agents IA](/services/agents-ia) qui répondent à vos visiteurs.

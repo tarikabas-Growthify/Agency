@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { getMainServices } from '../utils/services';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
@@ -18,7 +19,7 @@ import heroHologram from '../assets/images/hero/hologram.webp';
 import heroDashboard from '../assets/images/hero/dashboard.webp';
 import balloon from '../assets/images/decor/balloon.png';
 
-const services = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);
+const services = await getMainServices();
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 3);
 

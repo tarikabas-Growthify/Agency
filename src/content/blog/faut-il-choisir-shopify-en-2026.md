@@ -7,7 +7,7 @@ author: "Saad Saoualif"
 cover: ../../assets/images/blog/shopify-2026.webp
 coverAlt: "Balance en équilibre avec un sac de shopping d'un côté et des cubes de code de l'autre, illustrant le choix d'une plateforme e-commerce"
 category: "E-commerce"
-service: creation-site-web
+service: agence-shopify
 faq:
   - q: "Combien coûte la création d'une boutique Shopify ?"
     a: "Il faut distinguer l'abonnement Shopify (à partir de quelques dizaines d'euros par mois) et la création de la boutique : design, intégration du thème, paramétrage et applications. Le budget de création dépend surtout du design (thème adapté ou sur mesure) et du nombre de fonctions. À titre d'exemple, la boutique de prêt-à-porter Atelier Hanami, présentée dans notre portfolio, a représenté un budget de 4 000 €."
@@ -54,15 +54,15 @@ Une boutique propre peut être en ligne en quelques jours, et l'infrastructure s
 Shopify n'est pas gratuit. Au moment où nous écrivons, la [page tarifs de Shopify](https://www.shopify.com/fr/tarifs) affiche un forfait Basic à 27 € par mois en facturation annuelle (36 € en mensuel), et Shopify Plus à partir de 2 100 € par mois. À cela s'ajoutent :
 
 - **Les commissions** : si vous n'utilisez pas Shopify Payments, la plateforme prélève des frais sur chaque vente (2 % sur le forfait Basic, moins sur les forfaits supérieurs), en plus des frais de votre prestataire de paiement.
-- **Les applications** : abonnements, filtres avancés, avis clients, programmes de fidélité… Beaucoup de fonctions utiles passent par des applications payantes, et la facture mensuelle grimpe vite.
+- **Les applications** : abonnements, filtres avancés, avis clients, programmes de fidélité… Beaucoup de fonctions utiles passent par des applications payantes, et la facture mensuelle grimpe vite. Tous les postes sont détaillés dans notre guide du [prix d'une boutique Shopify](/blog-post/prix-boutique-shopify).
 
 ### Une dépendance à la plateforme
 
-Vous ne possédez pas le code de votre boutique. Certaines personnalisations profondes sont impossibles ou demandent un développement spécifique, et changer de solution plus tard représente un vrai chantier.
+Vous ne possédez pas le code de votre boutique. Certaines personnalisations profondes sont impossibles ou demandent un développement spécifique, et changer de solution plus tard représente un vrai chantier, dans un sens comme dans l'autre (voir notre guide pour [migrer vers Shopify](/blog-post/migrer-vers-shopify)).
 
 ### Un blog moins riche
 
-Le SEO technique des fiches produits et des collections est solide. En revanche, la partie blog reste plus limitée que sur WordPress ou Webflow, ce qui compte si le contenu est au cœur de votre acquisition.
+Le [SEO technique de Shopify](/blog-post/seo-shopify) est solide pour les fiches produits et les collections. En revanche, la partie blog reste plus limitée que sur WordPress ou Webflow, ce qui compte si le contenu est au cœur de votre acquisition.
 
 ## Shopify ou WooCommerce ? Et face à PrestaShop ?
 
@@ -102,9 +102,9 @@ Et si vous n'avez rien à vendre en ligne (site de présentation, portfolio, ass
 
 Shopify est conçu pour qu'on puisse lancer une boutique sans coder. Pour tester un produit ou démarrer petit, un thème bien choisi et quelques réglages suffisent.
 
-Les choses se compliquent quand la boutique devient un vrai canal de vente. Le développement Shopify demande alors des compétences précises : thème sur mesure fidèle à votre marque, structure des collections pensée pour le SEO, migration depuis WooCommerce ou PrestaShop sans perte de référencement, connexion à vos outils de gestion, vitesse sur mobile.
+Les choses se compliquent quand la boutique devient un vrai canal de vente. Le [développement Shopify](/blog-post/developpement-shopify) demande alors des compétences précises : thème sur mesure fidèle à votre marque, structure des collections pensée pour le SEO, migration depuis WooCommerce ou PrestaShop sans perte de référencement, connexion à vos outils de gestion, vitesse sur mobile.
 
-C'est le rôle d'une [agence Shopify à Paris](/services/creation-site-web) comme Growthify. Pour [Atelier Hanami](/projects/conception-et-developpement-boutique-shopify), une marque de prêt-à-porter, nous avons réalisé les maquettes Figma puis intégré une boutique Shopify 100 % responsive, avec paiements, livraison et suivi marketing prêts dès le lancement.
+C'est le rôle d'une [agence Shopify à Paris](/services/agence-shopify) comme Growthify. Pour [Atelier Hanami](/projects/conception-et-developpement-boutique-shopify), une marque de prêt-à-porter, nous avons réalisé les maquettes Figma puis intégré une boutique Shopify 100 % responsive, avec paiements, livraison et suivi marketing prêts dès le lancement.
 
 ## Ce que l'IA change pour une boutique Shopify
 
@@ -120,4 +120,4 @@ Ces automatisations prolongent les [tendances e-commerce de 2026](/blog-post/ten
 
 Shopify reste en 2026 l'un des moyens les plus rapides de lancer une boutique fiable et pensée pour convertir. Ses limites sont connues : coûts qui s'additionnent, dépendance à l'écosystème, blog moins riche que WordPress. Si votre priorité est de vendre et de grandir, c'est souvent le meilleur choix.
 
-Ouvrir une boutique Shopify est à la portée de tous. La rendre plus performante que celles de vos concurrents est un autre métier : design UX/UI, structure des pages, suivi des données et optimisation du tunnel d'achat. Vous voulez lancer ou optimiser votre boutique ? Découvrez notre accompagnement en [création de boutique Shopify et de site e-commerce](/services/creation-site-web), ou [contactez-nous](/contact-us) pour un audit offert.
+Ouvrir une boutique Shopify est à la portée de tous. La rendre plus performante que celles de vos concurrents est un autre métier : design UX/UI, structure des pages, suivi des données et optimisation du tunnel d'achat. Vous voulez lancer ou optimiser votre boutique ? Découvrez notre accompagnement en [création de boutique Shopify](/services/agence-shopify), ou [contactez-nous](/contact-us) pour un audit offert.

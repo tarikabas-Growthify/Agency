@@ -14,7 +14,9 @@ export async function getStaticPaths() {
   const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   return services.map((service) => {
     // 6 articles quand le service en compte au moins 6, sinon 3 : les rangées restent complètes
-    const own = posts.filter((p) => p.data.service?.id === service.id);
+    // un service affiche aussi les articles de ses pages rattachées (ex. Shopify sous Création de site web)
+    const ids = [service.id, ...services.filter((s) => s.data.parent === service.id).map((s) => s.id)];
+    const own = posts.filter((p) => p.data.service && ids.includes(p.data.service.id)).sort((a, b) => Number(b.data.service?.id === service.id) - Number(a.data.service?.id === service.id));
     return { params: { slug: service.id }, props: { service, all: services, posts: own.slice(0, own.length >= 6 ? 6 : 3) } };
   });
 }
@@ -27,7 +29,8 @@ interface Props {
 const { service, all, posts } = Astro.props;
 const { Content } = await render(service);
 const d = service.data;
-const others = all.filter((s) => s.id !== service.id);
+const others = all.filter((s) => s.id !== service.id && !s.data.parent);
+const parent = all.find((s) => s.id === d.parent);
 
 const serviceLd = {
   '@context': 'https://schema.org',
@@ -41,6 +44,7 @@ const serviceLd = {
 };
 const crumbs = [
   { name: 'Services', href: '/services' },
+  ...(parent ? [{ name: parent.data.title, href: `/services/${parent.id}` }] : []),
   { name: d.title, href: `/services/${service.id}` },
 ];
 ---
