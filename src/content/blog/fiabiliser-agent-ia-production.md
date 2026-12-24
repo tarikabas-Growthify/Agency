@@ -84,7 +84,7 @@ Et relancez l'évaluation avant chaque changement, même petit.
 
 Depuis août 2026, les règles de transparence du [règlement européen sur l'IA](https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai) s'appliquent. Si un agent parle à vos clients, ils doivent savoir qu'ils échangent avec une machine. Le RGPD, lui, continue de s'appliquer à toutes les données personnelles traitées.
 
-Certains usages, comme le tri de candidatures, sont classés à haut risque et soumis à des obligations bien plus lourdes, applicables à partir de décembre 2027. Pour ces projets, faites-vous accompagner par un juriste.
+Certains usages, comme le tri de candidatures, sont classés à haut risque et soumis à des obligations bien plus lourdes, applicables à partir de décembre 2027. Pour ces projets, faites-vous accompagner par un juriste. Nous détaillons ces règles dans notre guide [agent IA, sécurité et RGPD](/blog-post/securite-rgpd-agent-ia).
 
 ## La liste de contrôle avant le lancement
 

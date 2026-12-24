@@ -88,6 +88,8 @@ Remarquez l'étape 3. Un devis qui oublie le temps de vérification vous promet 
 - **Utilisez un petit modèle quand il suffit**, et réservez le plus puissant aux cas difficiles.
 - **Vérifiez les aides.** Bpifrance finance par exemple une partie d'un diagnostic, le Diag Data IA. Les conditions évoluent, renseignez-vous auprès d'eux.
 
+Un [audit IA](/blog-post/audit-ia-entreprise) bien mené évite surtout de payer pour le mauvais projet.
+
 ## Les 6 questions à poser sur un devis IA
 
 1. Quelle tâche précise l'agent réalise-t-il, et comment mesurera-t-on sa réussite ?
@@ -97,7 +99,7 @@ Remarquez l'étape 3. Un devis qui oublie le temps de vérification vous promet 
 5. À qui appartiennent le code, les consignes et les données ?
 6. Que se passe-t-il si le prototype n'est pas concluant ?
 
-La sixième question est la plus révélatrice. Un prestataire sérieux prévoit une porte de sortie.
+La sixième question est la plus révélatrice. Un prestataire sérieux prévoit une porte de sortie. Pour aller plus loin, voyez comment [choisir une agence IA](/blog-post/choisir-agence-ia).
 
 ## Conclusion : payez pour un résultat, pas pour une technologie
 

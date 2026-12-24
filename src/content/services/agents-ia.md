@@ -47,13 +47,20 @@ Beaucoup d'offres « d'IA » se résument à un scénario automatique avec un ap
 
 Growthify est une **agence IA à Paris** qui conçoit l'étage au-dessus : des **agents IA sur mesure** qui comprennent une situation, consultent vos données, choisissent les bonnes actions et demandent votre accord quand il le faut.
 
-## Une IA avancée, expliquée simplement
+## Par où commencer ?
 
-- **Vous hésitez entre un agent et un scénario automatique ?** Notre comparatif [agent IA ou automatisation n8n](/blog-post/agent-ia-ou-automatisation-n8n) vous aide à choisir le bon niveau.
-- **Votre savoir est éparpillé dans des documents ?** Un [RAG](/blog-post/rag-entreprise) permet à l'IA de répondre à partir de vos propres sources.
-- **Votre processus est long et mobilise plusieurs compétences ?** C'est le terrain des [systèmes multi-agents](/blog-post/systeme-multi-agents).
-- **Votre prototype n'arrive pas à passer en production ?** Voici comment [fiabiliser un agent IA](/blog-post/fiabiliser-agent-ia-production).
-- **Vous préparez un budget ?** Consultez les [prix observés pour un agent IA](/blog-post/prix-agent-ia).
+- **Vous cherchez le bon premier projet.** Un [audit IA](/blog-post/audit-ia-entreprise) repère les tâches qui en valent la peine. Vous pouvez aussi comparer [agent IA et automatisation n8n](/blog-post/agent-ia-ou-automatisation-n8n).
+- **Vous préparez un budget.** Voici les [prix observés pour un agent IA](/blog-post/prix-agent-ia).
+- **Vous comparez des prestataires.** Notre guide pour [choisir une agence IA](/blog-post/choisir-agence-ia) liste les questions à poser, à nous comme aux autres.
+- **Vos clients attendent vos réponses.** Découvrez ce qu'un [agent IA de service client](/blog-post/agent-ia-service-client) peut faire, et ce qu'il doit laisser.
+
+## L'IA avancée, expliquée simplement
+
+- **Interroger vos documents** : le [RAG en entreprise](/blog-post/rag-entreprise).
+- **Agir dans vos outils** : le standard [MCP](/blog-post/mcp-connecter-agent-ia-outils).
+- **Répartir un travail complexe** : les [systèmes multi-agents](/blog-post/systeme-multi-agents).
+- **Passer de la démo à l'usage réel** : comment [fiabiliser un agent IA](/blog-post/fiabiliser-agent-ia-production).
+- **Protéger vos données** : [sécurité et RGPD](/blog-post/securite-rgpd-agent-ia), ou [IA souveraine](/blog-post/ia-souveraine-entreprise) pour les cas sensibles.
 
 ## Des produits en ligne, pas seulement des démonstrations
 

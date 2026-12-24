@@ -71,7 +71,7 @@ Un RAG manipule souvent des données personnelles : noms, contrats, échanges. T
 - **Respecter les droits existants.** L'IA ne doit jamais montrer à quelqu'un un document qu'il ne pourrait pas ouvrir lui-même.
 - **Garder la main sur l'effacement.** Un document supprimé doit disparaître aussi de l'index.
 
-L'ANSSI, l'agence française de cybersécurité, consacre d'ailleurs un [guide aux systèmes RAG](https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative). C'est une bonne lecture pour votre responsable informatique.
+L'ANSSI, l'agence française de cybersécurité, consacre d'ailleurs un [guide aux systèmes RAG](https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative). C'est une bonne lecture pour votre responsable informatique. Pour une vue d'ensemble, voyez notre guide [agent IA, sécurité et RGPD](/blog-post/securite-rgpd-agent-ia), et pour les données très sensibles, celui sur l'[IA souveraine](/blog-post/ia-souveraine-entreprise).
 
 ## Comment lancer un projet RAG en 5 étapes
 

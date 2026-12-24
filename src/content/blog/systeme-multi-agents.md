@@ -27,7 +27,7 @@ L'idée est séduisante : une équipe d'IA qui travaille pendant que vous dormez
 L'organisation la plus courante ressemble à une petite équipe :
 
 - **Un agent coordinateur** reçoit la demande, la découpe et distribue le travail.
-- **Des agents spécialisés** traitent chacun leur partie, avec leurs propres outils et leurs propres consignes.
+- **Des agents spécialisés** traitent chacun leur partie, avec leurs propres outils (souvent branchés grâce au standard [MCP](/blog-post/mcp-connecter-agent-ia-outils)) et leurs propres consignes.
 - **Un agent de contrôle** relit, compare, signale les incohérences.
 - **Un humain** valide ce qui engage l'entreprise.
 

@@ -41,6 +41,8 @@ En résumé : ChatGPT vous aide à faire le travail, un agent IA fait une partie
 
 Il répond aux questions fréquentes de vos clients sur votre site, par e-mail ou sur WhatsApp, 24 h/24 : horaires, suivi de commande, conditions de retour, disponibilité d'un produit. Quand la demande est sensible ou complexe, il passe la main à un membre de l'équipe avec un résumé de l'échange.
 
+Pour le mettre en place sans abîmer la relation, lisez notre guide de l'[agent IA de service client](/blog-post/agent-ia-service-client).
+
 ### 2. L'agent de qualification des prospects
 
 Chaque nouveau contact (formulaire, salon, LinkedIn) est analysé : taille de l'entreprise, besoin, budget, urgence. L'agent enrichit la fiche dans votre CRM, attribue un score et prévient le bon commercial. Vos vendeurs ne passent plus de temps sur les demandes qui ne correspondent pas à votre cible.

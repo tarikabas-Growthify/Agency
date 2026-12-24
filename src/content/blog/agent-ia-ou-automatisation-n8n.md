@@ -98,6 +98,8 @@ Ces sujets font l'objet de notre guide pour [passer du prototype à la productio
 
 Côté budget, l'écart est important. Notre guide du [prix d'un agent IA](/blog-post/prix-agent-ia) détaille chaque niveau.
 
+Pour repérer les bonnes tâches dans votre entreprise, suivez notre méthode d'[audit IA](/blog-post/audit-ia-entreprise).
+
 ## Conclusion : le bon niveau, pas le plus impressionnant
 
 La plupart des entreprises ont besoin des deux : des automatisations solides pour le quotidien, et un agent pour les cas qui demandent de la réflexion. Se tromper de niveau coûte cher dans les deux sens.
