@@ -474,6 +474,52 @@ p {
   background: var(--card);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
+.prose table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+.prose th,
+.prose td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  vertical-align: top;
+}
+.prose th {
+  background: rgb(109 76 250 / 0.18);
+  color: var(--text);
+  font-weight: 600;
+}
+.prose td {
+  border-top: 1px solid var(--line);
+}
+.prose td:first-child {
+  color: var(--text);
+  font-weight: 600;
+}
+.prose tbody tr:nth-child(even) td {
+  background: var(--card);
+}
+/* sur téléphone, le tableau défile dans son cadre au lieu de dépasser de l'écran */
+@media (max-width: 720px) {
+  .prose table {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .prose th,
+  .prose td {
+    min-width: 7.5rem;
+    padding: 0.7rem 0.8rem;
+  }
+}
 .prose > :first-child {
   margin-top: 0;
 }

@@ -51,7 +51,7 @@ Une page de service ou un article optimisé aujourd'hui peut encore vous amener 
 
 ### SEO vs publicité payante : deux rôles complémentaires
 
-Il ne s'agit pas d'opposer les deux. La publicité apporte de la vitesse, le SEO apporte de la durée. La bonne approche consiste souvent à utiliser la publicité pour tester vos messages et générer vos premières ventes, pendant que le référencement naturel monte en puissance. C'est exactement la logique d'une stratégie de [growth marketing](/services/growth-marketing) : combiner les canaux, mesurer, puis investir là où le retour est le meilleur.
+Il ne s'agit pas d'opposer les deux. La publicité apporte de la vitesse, le SEO apporte de la durée. La bonne approche consiste souvent à utiliser la publicité pour tester vos messages et générer vos premières ventes, pendant que le référencement naturel monte en puissance. C'est exactement la logique d'une stratégie de [growth marketing](/services/growth-marketing) : combiner les canaux, mesurer, puis investir là où le retour est le meilleur. Notre guide vous aide à [choisir vos canaux d'acquisition](/blog-post/canaux-acquisition-comment-choisir).
 
 ### Un effet prolongé dans les réponses des IA
 

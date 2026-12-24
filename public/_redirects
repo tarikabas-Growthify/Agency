@@ -14,6 +14,13 @@
 /services/growth-marketing-pour-saas-applications-mobiles     /services/growth-marketing    301
 /services/digital-marketing                                   /services/growth-marketing    301
 
+# Anciennes adresses encore en erreur 404 dans la Search Console (relevé du 2026-12-24)
+/services/growth-marketing-saas                               /services/growth-marketing    301
+/services/optimisation-conversion-cro                         /services/creation-site-web   301
+/services/seo-strategique                                     /services/strategie-seo       301
+/project-categories                                           /projects                     301
+/blog-post/rss.xml                                            /blog                         301
+
 # Ancienne version linguistique de Webflow encore connue de Google
 /fr                       /          301
 /fr/*                     /:splat    301

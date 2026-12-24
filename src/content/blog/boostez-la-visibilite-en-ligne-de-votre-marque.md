@@ -103,6 +103,6 @@ Pour booster la visibilité en ligne de votre marque, arrêtez de collectionner 
 
 Votre site web n'est pas un coût, c'est un investissement. Il doit être votre commercial le plus performant, au travail 24 h/24, 7 j/7.
 
-Cela n'est possible qu'avec une approche globale : la technique soutient le SEO, le design UX/UI soutient la conversion, le CRO maximise la rentabilité de l'ensemble, et l'IA accélère le tout. C'est le principe du growth marketing.
+Cela n'est possible qu'avec une approche globale : la technique soutient le SEO, le design UX/UI soutient la conversion, le CRO maximise la rentabilité de l'ensemble, et l'IA accélère le tout. C'est le principe du [growth marketing](/blog-post/growth-marketing-definition-methode).
 
 **Prêt à transformer votre visibilité en croissance ?** Growthify, [agence growth marketing et IA à Paris](/services/growth-marketing), analyse votre site et vos canaux d'acquisition pour identifier vos leviers de croissance immédiats, en [SEO](/services/strategie-seo) comme en [création de site web](/services/creation-site-web). [Demandez votre audit offert](/contact-us).

@@ -78,7 +78,7 @@ Suivre les tendances ne suffit pas : encore faut-il qu'elles fassent grimper vos
 - **Conversion** : transformer ces visites en commandes avec des fiches produits vidéo, un parcours mobile fluide et un paiement express.
 - **Fidélisation** : faire revenir vos clients grâce à des relances et des recommandations personnalisées par l'IA.
 
-La méthode est toujours la même : une hypothèse, un test, une mesure. Une vidéo ajoutée sur une fiche produit fait-elle progresser le taux de conversion ? Si oui, on l'étend au reste du catalogue. Sinon, on passe au test suivant. C'est ainsi que le budget va aux leviers qui rapportent vraiment.
+La [méthode du growth marketing](/blog-post/growth-marketing-definition-methode) est toujours la même : une hypothèse, un test, une mesure. Une vidéo ajoutée sur une fiche produit fait-elle progresser le taux de conversion ? Si oui, on l'étend au reste du catalogue. Sinon, on passe au test suivant. C'est ainsi que le budget va aux leviers qui rapportent vraiment.
 
 Cette approche commence dès la création de la boutique : pour [Atelier Hanami](/projects/conception-et-developpement-boutique-shopify), une marque de prêt-à-porter, nous avons conçu une boutique Shopify 100 % responsive, avec paiements et suivi marketing prêts dès le lancement.
 

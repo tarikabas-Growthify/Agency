@@ -48,3 +48,14 @@ Chez Growthify, nous construisons votre **stratégie digitale** comme un systèm
 Notre différence : nous intégrons l'intelligence artificielle à chaque étape. Des [agents IA](/services/agents-ia) qui qualifient vos leads, des contenus produits plus vite, des campagnes personnalisées à grande échelle.
 
 Résultat : des tests plus nombreux, des décisions plus rapides et un coût d'acquisition qui baisse. Que vous soyez une PME, un SaaS ou un e-commerce, nous adaptons la méthode à vos objectifs.
+
+## Ce que fait une agence growth marketing
+
+Une agence growth marketing ne vend pas un canal, elle cherche où votre parcours client perd du monde, puis elle teste des solutions. Concrètement, nous vous aidons à :
+
+- **comprendre et appliquer la méthode**, expliquée dans notre guide du [growth marketing](/blog-post/growth-marketing-definition-methode) ;
+- **choisir vos [canaux d'acquisition](/blog-post/canaux-acquisition-comment-choisir)** selon ce que coûte et rapporte chaque client ;
+- **lancer des tests rapides**, avec l'esprit du [growth hacking](/blog-post/growth-hacking-ou-growth-marketing) mais sans ses dérives ;
+- **trouver et garder des clients en [B2B et SaaS](/blog-post/growth-marketing-b2b-saas)**, où chaque contact compte.
+
+Vous comparez plusieurs prestataires ? Voici [les questions à poser avant de choisir](/blog-post/choisir-agence-growth-marketing), à nous comme aux autres.

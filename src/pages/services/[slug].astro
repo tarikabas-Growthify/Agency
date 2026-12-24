@@ -12,10 +12,11 @@ import { site } from '../../data/site';
 export async function getStaticPaths() {
   const services = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);
   const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-  return services.map((service) => ({
-    params: { slug: service.id },
-    props: { service, all: services, posts: posts.filter((p) => p.data.service?.id === service.id).slice(0, 3) },
-  }));
+  return services.map((service) => {
+    // 6 articles quand le service en compte au moins 6, sinon 3 : les rangées restent complètes
+    const own = posts.filter((p) => p.data.service?.id === service.id);
+    return { params: { slug: service.id }, props: { service, all: services, posts: own.slice(0, own.length >= 6 ? 6 : 3) } };
+  });
 }
 
 interface Props {

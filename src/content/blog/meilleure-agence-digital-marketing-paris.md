@@ -77,11 +77,11 @@ Le B2B demande une autre approche. Présente à Paris et dans plusieurs villes d
 
 Les deux termes sont souvent confondus. Une agence digital marketing gère vos canaux : publicité, réseaux sociaux, référencement. Une agence growth marketing part de vos objectifs de chiffre d'affaires et travaille tout le parcours client, de la première visite à la fidélisation.
 
-La méthode growth repose sur l'expérimentation, proche du growth hacking : des tests courts, mesurés, et des moyens concentrés sur les canaux qui fonctionnent vraiment. C'est l'approche à privilégier si vous cherchez une **stratégie digitale** pilotée par les résultats plutôt qu'une simple présence en ligne. Pour comprendre comment le SEO s'inscrit dans cette logique, lisez notre article sur [le SEO comme canal d'acquisition](/blog-post/seo-canal-acquisition-rentable).
+La [méthode growth](/blog-post/growth-marketing-definition-methode) repose sur l'expérimentation, proche du [growth hacking](/blog-post/growth-hacking-ou-growth-marketing) : des tests courts, mesurés, et des moyens concentrés sur les canaux qui fonctionnent vraiment. C'est l'approche à privilégier si vous cherchez une **stratégie digitale** pilotée par les résultats plutôt qu'une simple présence en ligne. Pour comprendre comment le SEO s'inscrit dans cette logique, lisez notre article sur [le SEO comme canal d'acquisition](/blog-post/seo-canal-acquisition-rentable).
 
 ## Comment choisir votre agence digital marketing
 
-Avant de signer, vérifiez ces points :
+Avant de signer, vérifiez ces points (et si vous hésitez encore sur la formule, comparez [agence, consultant et freelance](/blog-post/choisir-agence-growth-marketing)) :
 
 - **Des objectifs liés à votre chiffre d'affaires** : fuyez les promesses de visibilité ou de « likes ». Exigez des indicateurs comme le coût par acquisition ou le retour sur dépenses publicitaires (ROAS).
 - **La propriété de vos comptes et données** : vos comptes publicitaires (Google Ads, Meta) et vos outils d'analyse doivent rester à votre nom.
