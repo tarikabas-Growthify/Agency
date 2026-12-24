@@ -87,6 +87,8 @@ Pour le maîtriser :
 - **Informez vos utilisateurs** qu'une fonctionnalité repose sur l'IA. Le règlement européen sur l'IA (AI Act) prévoit justement des obligations de transparence de ce type.
 - **Laissez la main à l'utilisateur** : il doit pouvoir corriger un résultat. L'IA se trompe parfois, et une correction facile vaut mieux qu'une erreur imposée.
 
+Pour aller plus loin, notre guide explique comment [fiabiliser une IA avant sa mise en production](/blog-post/fiabiliser-agent-ia-production).
+
 ## Un exemple réel : l'IA nutritionnelle de FireFits
 
 Pour [FireFits](/projects/firefits-marketplace-coachs-sportifs), une marketplace de coachs sportifs avec son application iPhone et Android, nous avons intégré une IA qui analyse les repas en photo. L'utilisateur photographie son assiette, l'IA reconnaît les aliments et estime les calories, protéines, glucides et lipides.

@@ -75,7 +75,7 @@ Ces positions changent chaque semaine : c'est tout l'intérêt de suivre le [rad
 - **Choisir un outil en connaissance de cause** : entre deux solutions, celle dont l'adoption accélère a plus de chances d'être maintenue et enrichie.
 - **Éviter les effets de mode** : un outil en perte de vitesse mérite une vérification avant d'y construire vos processus.
 - **Trouver des idées d'usage** : les workflows aident à passer de la curiosité à un premier cas concret.
-- **Préparer un projet d'automatisation** : repérer les outils qui montent, comme n8n en ce moment, avant de concevoir un [agent IA ou une automatisation](/services/agents-ia) pour votre équipe.
+- **Préparer un projet d'automatisation** : repérer les outils qui montent, comme n8n en ce moment, avant de choisir entre [un agent IA et une automatisation](/blog-post/agent-ia-ou-automatisation-n8n) pour votre équipe.
 
 ## Ce que ce projet dit de notre façon de travailler
 
@@ -91,4 +91,4 @@ Remplacez « tendances de l'IA » par « vos ventes », « vos campagnes » ou �
 
 Suivre l'IA ne devrait pas être un travail à plein temps. Avec des données publiques, une méthode claire et un rendez-vous hebdomadaire, la veille devient un réflexe de quelques minutes. Consultez [AI Trends Radar](https://aitrendsradar.com) chaque lundi pour savoir ce qui compte vraiment.
 
-Vous voulez le même type d'outil pour votre activité, un tableau de bord automatisé ou un agent qui résume vos chiffres chaque semaine ? Growthify, agence IA à Paris, conçoit des [agents IA et des automatisations sur mesure](/services/agents-ia). [Demandez votre audit IA offert](/contact-us).
+Vous voulez le même type d'outil pour votre activité, un tableau de bord automatisé ou un agent qui résume vos chiffres chaque semaine ? Growthify, agence IA à Paris, conçoit des [agents IA sur mesure](/services/agents-ia). [Demandez votre audit IA offert](/contact-us).

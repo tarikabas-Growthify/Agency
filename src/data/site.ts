@@ -15,7 +15,7 @@ export const site = {
   url: 'https://www.growthify.fr',
   title: 'Agence IA et growth marketing à Paris | Growthify',
   description:
-    "Growthify accélère la croissance des PME et startups avec des agents IA sur mesure, l'automatisation et le growth marketing. Agence à Paris, audit offert.",
+    "Growthify accélère la croissance des PME et startups avec des agents IA sur mesure, connectés à leurs données, et le growth marketing. Agence à Paris, audit offert.",
   email: 'management@growthify.fr',
   phone: '+33 6 34 38 90 46',
   phoneHref: 'tel:+33634389046',
@@ -95,8 +95,8 @@ export const team = [
 
 export const pillars = [
   {
-    title: 'IA et automatisation',
-    text: "Des agents IA qui prennent en charge vos tâches répétitives et répondent à vos clients 24 h/24.",
+    title: 'IA sur mesure',
+    text: "Des agents IA avancés, connectés à vos données, qui comprennent, décident et agissent sous votre contrôle.",
   },
   {
     title: 'Growth marketing',
@@ -112,14 +112,14 @@ export const strengths = [
   'Agents IA sur mesure, connectés à vos outils',
   'Stratégies growth pilotées par la donnée',
   'Sites et applications optimisés pour le SEO et la conversion',
-  'Outils modernes : Claude, GPT, n8n, Shopify, Webflow…',
+  'Des modèles choisis selon le besoin : Claude, GPT, Mistral',
   'Un seul partenaire, de la stratégie à la mise en production',
 ];
 
 export const faq = [
   {
     q: 'Que fait une agence IA et growth marketing ?',
-    a: "Growthify aide les entreprises à grandir sur deux leviers : l'intelligence artificielle (agents IA sur mesure, automatisation de vos processus) et le growth marketing (stratégie d'acquisition, conversion, fidélisation). Nous développons aussi les sites web et applications mobiles qui les rendent possibles.",
+    a: "Growthify aide les entreprises à grandir sur deux leviers : l'intelligence artificielle (agents IA sur mesure, IA connectée à vos documents, systèmes multi-agents) et le growth marketing (stratégie d'acquisition, conversion, fidélisation). Nous développons aussi les sites web et applications mobiles qui les rendent possibles.",
   },
   {
     q: "Comment l'IA peut-elle aider mon entreprise à grandir ?",

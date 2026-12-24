@@ -72,7 +72,7 @@ Les deux sont complémentaires, et le bon choix dépend de la tâche :
 - **L'automatisation IA** enchaîne des étapes connues à l'avance : quand un formulaire arrive, créer la fiche dans le CRM, envoyer un e-mail de confirmation, prévenir le commercial. Des outils comme n8n ou Make le font très bien, avec l'IA pour trier ou résumer au passage. C'est idéal pour les processus stables.
 - **L'agent IA** prend des décisions dans un cadre que vous fixez : comprendre une demande imprévue, chercher la bonne information, choisir la bonne action. C'est idéal quand chaque cas est un peu différent.
 
-Dans la plupart des PME, la meilleure solution combine les deux : des automatisations fiables pour le flux principal, et un agent pour les cas qui demandent du jugement. C'est l'approche que nous suivons pour l'[automatisation IA des PME](/services/agents-ia).
+Dans la plupart des PME, la meilleure solution combine les deux : des automatisations fiables pour le flux principal, et un agent pour les cas qui demandent du jugement. Notre comparatif [agent IA ou automatisation n8n](/blog-post/agent-ia-ou-automatisation-n8n) détaille comment choisir.
 
 ## Un exemple réel : l'IA qui analyse les repas en photo
 
@@ -91,6 +91,8 @@ Le budget dépend de trois facteurs :
 S'y ajoute un coût d'usage des modèles d'IA, généralement modeste pour le volume d'une PME.
 
 La bonne approche consiste à **commencer petit** : un premier agent sur une tâche précise, testé sur vos vraies données. Vous mesurez le temps gagné, puis vous décidez d'aller plus loin. C'est ainsi que l'investissement reste maîtrisé et rentable.
+
+Pour des ordres de grandeur, consultez notre guide du [prix d'un agent IA](/blog-post/prix-agent-ia).
 
 ## Comment mettre en place un agent IA en 4 étapes
 

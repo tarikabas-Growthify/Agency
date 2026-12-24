@@ -157,6 +157,9 @@ Variantes présentes sur le site :
 ### Positionnement face aux alternatives
 - **Face aux agences de contenu « IA générative »** : nous ne produisons pas du texte en masse, nous
   construisons des agents qui font des tâches de bout en bout. D'où la règle : ne pas dire « IA générative ».
+- **Face aux agences d'automatisation (n8n, Make)** *(ajout du 2026-12-24)* : un scénario suit un chemin fixe et
+  s'arrête au premier imprévu. Nous concevons des agents qui comprennent, choisissent leurs étapes et sont évalués
+  sur des cas réels. Ne pas dénigrer ces outils : on les recommande quand ils suffisent.
 - **Face aux agences web classiques** : un beau site ne suffit plus. Nous livrons un système de
   croissance mesuré, pas seulement un livrable (article « Un beau site internet ne suffit plus »).
 - **Face à « on utilise déjà ChatGPT »** : ChatGPT répond à des questions ; un agent sur mesure connaît
@@ -234,7 +237,8 @@ La voix reste la même ; le ton varie selon trois réglages.
 | Terme | Usage | À la place de |
 |---|---|---|
 | agents IA sur mesure | le service phare, toujours au pluriel ou « un agent IA sur mesure » | chatbot, bot, IA générative |
-| automatisation IA | les workflows automatisés | robotisation, RPA |
+| automatisation IA | les workflows simples, en complément des agents (pas le cœur de l'offre) | robotisation, RPA |
+| RAG, système multi-agents, évaluation | l'IA avancée ; toujours expliqués à la première mention | « IA dernière génération », « IA de pointe » |
 | growth marketing | la méthode d'acquisition, conversion, rétention | marketing digital classique |
 | agence IA et growth à Paris | présentation de l'agence | agence digitale, agence web (seuls) |
 | audit offert | l'offre d'entrée | consultation gratuite, devis gratuit |
